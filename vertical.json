@@ -1,0 +1,11 @@
+{
+  "product_id": "mortuary",
+  "display_name": "MortuaryTasksAI",
+  "tool_prefix": "mortuarytasksai",
+  "api_base_url": "https://api.lawtasksai.com",
+  "website_url": "https://mortuarytasksai.com",
+  "billing_url": "https://mortuarytasksai.com/buy-credits.html",
+  "support_email": "support@mortuarytasksai.com",
+  "privacy_summary": "MortuaryTasksAI servers handle authentication, credits, catalog/search metadata, and licensed skill delivery. MortuaryTasksAI does not process the user's task content. The user's chosen AI assistant or LLM performs the task work according to that provider's privacy terms.",
+  "first_prompt": "Check my MortuaryTasksAI credit balance."
+}
