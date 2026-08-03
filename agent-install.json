@@ -3,7 +3,7 @@
   "product_id": "mortuary",
   "product_name": "MortuaryTasksAI",
   "official_domain": "mortuarytasksai.com",
-  "official_github_repo": "https://github.com/laudoluxDev/mortuarytasksai-mcp",
+  "official_github_repo": "https://github.com/TasksAI-Official/mortuarytasksai-mcp",
   "official_package": "@tasksai/install",
   "installer": {
     "preferred": "npx",
@@ -13,7 +13,7 @@
         "@tasksai/install",
         "mortuary",
         "--source",
-        "https://github.com/laudoluxDev/mortuarytasksai-mcp"
+        "https://github.com/TasksAI-Official/mortuarytasksai-mcp"
       ],
       "requires": [
         "node",
